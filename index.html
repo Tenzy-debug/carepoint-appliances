@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Point | Home Appliances</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <img src="images/logo.jpg" alt="Care Point Logo">
+        </a>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#booking">Book Now</a></li>
+        </ul>
+
+        <a href="#booking" class="book-btn">
+            Hire a Technician
+        </a>
+    </nav>
+
+    <!-- HOMEPAGE -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-tag">CARE POINT HOME APPLIANCES</p>
+
+            <h1>We Bring Your Appliances Back to Life.</h1>
+
+            <p>
+                Get reliable home appliance repairs from our
+                skilled and experienced technicians.
+            </p>
+
+            <a href="#booking" class="hero-btn">
+                Book a Technician →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/technician.jpg"
+                 alt="Technician repairing a home appliance">
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <p>Professional care for your home appliances.</p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Appliance Repairs</h3>
+                <p>Reliable repairs handled by skilled technicians.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Appliance Maintenance</h3>
+                <p>Professional servicing for your appliances.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Technician Booking</h3>
+                <p>
+                    Request a technician for your appliance
+                    repair needs.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us" id="why-us">
+        <h2>Why Choose Care Point?</h2>
+
+        <p>
+            We are committed to providing dependable
+            appliance repair services.
+        </p>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <div class="why-icon">👨🏿‍🔧</div>
+                <h3>Skilled Technicians</h3>
+                <p>
+                    Our technicians handle your appliances
+                    with professional care.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🛠️</div>
+                <h3>Reliable Service</h3>
+                <p>
+                    We focus on providing dependable
+                    repair and maintenance services.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">📅</div>
+                <h3>Easy Booking</h3>
+                <p>
+                    Request a technician quickly through
+                    our online booking form.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">💬</div>
+                <h3>Customer Support</h3>
+                <p>
+                    Contact us directly through WhatsApp
+                    whenever you need assistance.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="team">
+        <h2>Meet Our Technicians</h2>
+        <p>Skilled professionals ready to assist you.</p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="images/ichigo.jpg"
+                         alt="Illustrative portrait of Technician 1">
+                </div>
+                <h3>Adeyosimi Caleb Akintunde</h3>
+                <p>Appliance Technician</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="images/ichigo2.jpg"
+                         alt="Illustrative portrait of Technician 2">
+                </div>
+                <h3>Olabamiwa Andrew Peter</h3>
+                <p>Appliance Technician</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="images/ichigo3.jpg"
+                         alt="Illustrative portrait of Technician 3">
+                </div>
+                <h3>Ikuejamuwa Lekan Henry</h3>
+                <p>Appliance Technician</p>
+            </div>
+
+        </div>
+
+        <p class="team-note">Illustrative technician portraits.</p>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="booking">
+        <h2>Book a Technician</h2>
+
+        <p>
+            Tell us what needs fixing and we will assist you.
+        </p>
+
+        <form id="bookingForm">
+
+            <label for="customerName">Full Name</label>
+            <input type="text"
+                   id="customerName"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel"
+                   id="phone"
+                   placeholder="Enter your phone number"
+                   required>
+
+            <label for="appliance">Appliance</label>
+            <input type="text"
+                   id="appliance"
+                   placeholder="What needs repairing?"
+                   required>
+
+            <label for="problem">Describe the Problem</label>
+            <textarea id="problem"
+                      placeholder="Explain the fault"
+                      required></textarea>
+
+            <label for="date">Preferred Date</label>
+            <input type="date"
+                   id="date"
+                   required>
+
+            <button type="submit">
+                Book via WhatsApp
+            </button>
+
+        </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Need assistance? Reach out to Care Point.</p>
+
+        <a href="https://wa.me/2349038269891"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Chat on WhatsApp
+
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © Care Point Home Appliances.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
